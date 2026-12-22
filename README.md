@@ -1,6 +1,6 @@
 # Personal-website
 this personal website is based off my personal experiences i included cool animations and AI typing effects as the page loads.
-it aswell includes images of projects ive worked on 
+it aswell includes images of projects ive worked on including cross breeding chilis. electronic development using jlpcb. and many other projects over the years
 <img width="1587" height="850" alt="image" src="https://github.com/user-attachments/assets/fc9d172d-1fce-4949-bfac-7f195effbb25" />
 <img width="1587" height="850" alt="image" src="https://github.com/user-attachments/assets/806a93a7-5c0c-4ca2-8aee-4ea9b18049df" />
 Playable link: https://lizardman343242.github.io/

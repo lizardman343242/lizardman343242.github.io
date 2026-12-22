@@ -5,3 +5,4 @@ it aswell includes images of projects ive worked on including cross breeding chi
 <img width="1587" height="850" alt="image" src="https://github.com/user-attachments/assets/806a93a7-5c0c-4ca2-8aee-4ea9b18049df" />
 Playable link: https://lizardman343242.github.io/
 theirs no download needed because its simply a personal website
+ai was used to find the animations from reactbits
